@@ -14,7 +14,8 @@ The AMBA APB is for low-power peripherals. AMBA APB is optimized for minimal pow
 
 The overall architecture looks like the following:
 
-![alt text](bd.png)
+<img width="649" height="272" alt="Block Diagram" src="https://github.com/user-attachments/assets/6d953e81-4a9e-4ada-8135-2fd6b9d1892a" />
+
 
 ## Basic Terminology
 
@@ -78,7 +79,8 @@ To design and simulate a synthesizable AHB to APB bridge interface using Verilog
 
 The diagram below shows the interface:
 
-![alt text](<dia 2.png>)
+<img width="489" height="270" alt="Interface Diagram" src="https://github.com/user-attachments/assets/cefecbc1-2589-4f1e-ad26-4f091fd4b502" />
+
 
 ### Basic Implementation Tools
 
@@ -104,19 +106,23 @@ The design files are attached in the repository along with the AHB Master and AP
 
 ### Simulation Results
 
+<img width="1363" height="653" alt="Waveform" src="https://github.com/user-attachments/assets/1876e0d3-911d-485e-90f1-0d72a3142909" />
+
 It consists of a write operation followed by a read operation on the AHB Bus which is successfully mapped to the APB bus according to the interfacing.
 
-![alt text](<dia 3.png>)
+
 
 ### Synthesis Results
 
 * **RTL Model:**
 
-![alt text](<dia 4.png>)
+<img width="1366" height="700" alt="Synthesis Diagram" src="https://github.com/user-attachments/assets/d3d2f041-ab31-4eda-a889-8f89f3f9e4f7" />
+
 
 * **State Machine Viewer:**
 
-![alt text](<dia 5.png>)
+<img width="1364" height="699" alt="FSM" src="https://github.com/user-attachments/assets/0443a342-47f0-4f43-8c78-4ba902b41ad6" />
+
 
 ## Further Work
 
